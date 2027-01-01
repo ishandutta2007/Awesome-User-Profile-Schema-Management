@@ -71,82 +71,82 @@ The global Identity and Access Management (IAM) and user directory market is est
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise open-source IAM server featuring Declarative User Profile schemas, custom attribute validators, user storage SPIs, and flexible protocol mappers.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open-source authentication and authorization server providing 2FA, SSO, and extensible LDAP/file-backed user profile attributes.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source user authentication and session management platform with customizable user metadata schemas and multi-tenant profile storage.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible open-source Identity Provider supporting dynamic JSON user attributes, custom property mappings (Python expressions), and SCIM 2.0 outbound provisioning.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native, headless user management system powered by customizable JSON Schema (`identity.schema.json`) definitions for user traits, validation rules, and verification flows.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   UI-first open-source IAM platform featuring customizable user profile fields, field visibility/validation rules, and multi-application attribute sync.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source Auth0 alternative offering built-in user profile fields, arbitrary `customData` JSON storage, Management APIs, and custom JWT claims scripting.
 
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   OpenID Connect Identity Provider that acts as a portal to other identity providers via pluggable connectors (LDAP, SAML, OIDC) with claims mapping.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Turnkey open-source identity infrastructure built on event sourcing with multi-tenant metadata key-value schemas, custom claims actions, and audit-ready profile history.
 
-- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
+- **[Better Auth](https://github.com/better-auth/better-auth)** [![GitHub_Stars](https://img.shields.io/github/stars/better-auth/better-auth?style=social&color=white)](https://github.com/better-auth/better-auth/stargazers)  
   TypeScript authentication framework allowing developers to extend core user and session database schemas with type-safe custom fields and automatic migrations.
 
-- **[Supabase Auth (GoTrue)](https://github.com/supabase/auth)** [![GitHub stars](https://img.shields.io/github/stars/supabase/auth?style=social&color=white)](https://github.com/supabase/auth/stargazers)  
+- **[Supabase Auth (GoTrue)](https://github.com/supabase/auth)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/auth?style=social&color=white)](https://github.com/supabase/auth/stargazers)  
   Open-source authentication server supporting structured `raw_user_meta_data` and `raw_app_meta_data` JSONB columns paired with PostgreSQL row-level security triggers.
 
-- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
+- **[LLDAP (Light LDAP)](https://github.com/lldap/lldap)** [![GitHub_Stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
   Lightweight, opinionated open-source authentication server providing a simplified LDAP interface, GraphQL API, and custom user/group attribute management.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Modern, security-hardened identity management platform written in Rust featuring strict schema enforcement, POSIX account attributes, and OAuth2/OIDC claims.
 
-- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
+- **[Samba Active Directory](https://github.com/samba-team/samba)** [![GitHub_Stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
   Open-source implementation of Active Directory Domain Services supporting standard and custom AD LDAP schema extensions, Group Policy, and Kerberos.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Integrated open-source security information management solution combining 389 Directory Server, MIT Kerberos, Dogtag PKI, and extensible user/host profile schemas.
 
-- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
+- **[OpenLDAP](https://github.com/openldap/openldap)** [![GitHub_Stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
   Foundational open-source implementation of the Lightweight Directory Access Protocol (LDAP) supporting custom `.schema` objectClasses, attributeTypes, and overlays.
 
-- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
+- **[389 Directory Server](https://github.com/389ds/389-ds-base)** [![GitHub_Stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
   Enterprise-grade, high-performance open-source LDAPv3 server (upstream for Red Hat Directory Server) with dynamic schema management and multi-supplier replication.
 
-- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Comprehensive open-source Identity Governance and Administration (IGA) platform with XML/XSD schema extensions, inbound/outbound attribute mappings, and role-based provisioning.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Open-source enterprise system for managing digital identities, custom plain/derived/virtual user schemas, and bidirectional connectors across LDAP, SQL, and REST resources.
 
-- **[Gluu Server / Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers)  
+- **[Gluu Server / Janssen Project](https://github.com/JanssenProject/jans)** [![GitHub_Stars](https://img.shields.io/github/stars/JanssenProject/jans?style=social&color=white)](https://github.com/JanssenProject/jans/stargazers)  
   Cloud-native open-source IAM and digital identity platform supporting extensible LDAP/Couchbase/SQL user schemas, SCIM 2.0 APIs, and custom interception scripts.
 
-- **[go-scim2 / scim](https://github.com/elimity-com/scim)** [![GitHub stars](https://img.shields.io/github/stars/elimity-com/scim?style=social&color=white)](https://github.com/elimity-com/scim/stargazers)  
+- **[go-scim2 / scim](https://github.com/elimity-com/scim)** [![GitHub_Stars](https://img.shields.io/github/stars/elimity-com/scim?style=social&color=white)](https://github.com/elimity-com/scim/stargazers)  
   Open-source Go library implementing RFC 7643/7644 schemas, resource extensions, and attribute filtering for building SCIM 2.0 service providers.
 
-- **[Apache Directory SCIMple](https://github.com/apache/directory-scimple)** [![GitHub stars](https://img.shields.io/github/stars/apache/directory-scimple?style=social&color=white)](https://github.com/apache/directory-scimple/stargazers)  
+- **[Apache Directory SCIMple](https://github.com/apache/directory-scimple)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/directory-scimple?style=social&color=white)](https://github.com/apache/directory-scimple/stargazers)  
   Apache's open-source Java implementation of the SCIM 2.0 (RFC 7643/7644) specification for building standardized, schema-validated user provisioning endpoints.
 
-- **[scim2-models](https://github.com/yaal-coop/scim2-models)** [![GitHub stars](https://img.shields.io/github/stars/yaal-coop/scim2-models?style=social&color=white)](https://github.com/yaal-coop/scim2-models/stargazers)  
+- **[scim2-models](https://github.com/yaal-coop/scim2-models)** [![GitHub_Stars](https://img.shields.io/github/stars/yaal-coop/scim2-models?style=social&color=white)](https://github.com/yaal-coop/scim2-models/stargazers)  
   Pythonic, Pydantic-powered implementation of SCIM 2.0 Core and Enterprise User schemas with full JSON Schema validation and serialization.
 
 ### Additional Strong Open-Source Options
 
-- **[JSON Schema (Ajv)](https://github.com/ajv-validator/ajv)** [![GitHub stars](https://img.shields.io/github/stars/ajv-validator/ajv?style=social&color=white)](https://github.com/ajv-validator/ajv/stargazers) — High-speed runtime validation of custom user profile payloads and metadata extensions.
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) — Evaluate fine-grained authorization decisions directly against enriched user profile attributes (ABAC).
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers) — Pair user profile attributes with Zanzibar-style relationship-based access control (ReBAC) tuples.
-- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers) — Map directory user profile attributes into network VLAN, QoS, and RADIUS vendor-specific attributes.
-- **[Bento (formerly Benthos)](https://github.com/warpstreamlabs/bento)** [![GitHub stars](https://img.shields.io/github/stars/warpstreamlabs/bento?style=social&color=white)](https://github.com/warpstreamlabs/bento/stargazers) — Declarative, stream-based JSON attribute mapping and schema transformation pipelines between HRIS and IdPs.
+- **[JSON Schema (Ajv)](https://github.com/ajv-validator/ajv)** [![GitHub_Stars](https://img.shields.io/github/stars/ajv-validator/ajv?style=social&color=white)](https://github.com/ajv-validator/ajv/stargazers) — High-speed runtime validation of custom user profile payloads and metadata extensions.
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) — Evaluate fine-grained authorization decisions directly against enriched user profile attributes (ABAC).
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers) — Pair user profile attributes with Zanzibar-style relationship-based access control (ReBAC) tuples.
+- **[FreeRADIUS](https://github.com/FreeRADIUS/freeradius-server)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeRADIUS/freeradius-server?style=social&color=white)](https://github.com/FreeRADIUS/freeradius-server/stargazers) — Map directory user profile attributes into network VLAN, QoS, and RADIUS vendor-specific attributes.
+- **[Bento (formerly Benthos)](https://github.com/warpstreamlabs/bento)** [![GitHub_Stars](https://img.shields.io/github/stars/warpstreamlabs/bento?style=social&color=white)](https://github.com/warpstreamlabs/bento/stargazers) — Declarative, stream-based JSON attribute mapping and schema transformation pipelines between HRIS and IdPs.
 
 ---
 
